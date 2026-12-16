@@ -13,7 +13,7 @@
       "~/.local/share/Trash/files"
     ]
   },
-  "permissions": {
+  "permission": {
     "*": {},
     "bash": {
       "rm *": "deny",
