@@ -1,0 +1,27 @@
+# Secrets and identity — never commit
+credentials*
+*.key
+.env
+.env.*
+
+# Runtime state — not configuration
+.bash-permission-migrated
+agent-manager.json
+sessions/
+logs/
+cache/
+*.log
+*.tmp
+
+# Dependency installs (plugins / skills)
+node_modules/
+package.json
+package-lock.json
+pnpm-lock.yaml
+bun.lock
+yarn.lock
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

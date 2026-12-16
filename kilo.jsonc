@@ -1,0 +1,20 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "sandbox": {
+    "enabled": true,
+    "network": "deny",
+    "allowed_hosts": [
+      "github.com:443",
+      "api.github.com:443",
+      "*.tough"
+    ],
+    "writable_paths": [
+      "~/shared-output"
+    ]
+  },
+  "permission": {
+    "*": {
+      "*": "allow"
+    }
+  }
+}
