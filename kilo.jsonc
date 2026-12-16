@@ -9,12 +9,20 @@
       "*.tough"
     ],
     "writable_paths": [
-      "~/shared-output"
+      "/tmp/",
+      "~/.local/share/Trash/files"
     ]
   },
-  "permission": {
-    "*": {
-      "*": "allow"
+  "permissions": {
+    "*": {},
+    "bash": {
+      "rm *": "deny",
+      "git *": "deny"
+    },
+    "read": {
+      "*.env": "ask",
+      "~/.gnupg": "deny",
+      "~/.ssh": "deny"
     }
   }
 }
