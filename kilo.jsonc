@@ -2,12 +2,7 @@
   "$schema": "https://app.kilo.ai/config.json",
   "sandbox": {
     "enabled": true,
-    "network": "deny",
-    "allowed_hosts": [
-      "github.com:443",
-      "api.github.com:443",
-      "*.tough"
-    ],
+    "network": "allow",
     "writable_paths": [
       "/tmp/",
       "~/.local/share/Trash/files"
@@ -17,12 +12,16 @@
     "*": "allow",
     "bash": {
       "rm *": "deny",
-      "git *": "deny"
+      "git commit *": "deny"
     },
     "read": {
+      "*": "allow",
       "*.env": "ask",
       "~/.gnupg": "deny",
       "~/.ssh": "deny"
+    },
+    "edit": {
+      "*": "allow"
     }
   }
 }
