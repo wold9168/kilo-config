@@ -14,7 +14,7 @@
     ]
   },
   "permission": {
-    "*": {},
+    "*": "allow",
     "bash": {
       "rm *": "deny",
       "git *": "deny"
